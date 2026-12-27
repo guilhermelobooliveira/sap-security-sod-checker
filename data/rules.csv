@@ -1,0 +1,3 @@
+rule_id,permission_a,permission_b,severity,description
+DEMO-SOD-01,DEMO-DOC-CREATE,DEMO-PAYMENT-RELEASE,high,"Criar documento e liberar pagamento"
+DEMO-SOD-02,DEMO-VENDOR-EDIT,DEMO-PAYMENT-RELEASE,medium,"Alterar cadastro de fornecedor e liberar pagamento"
